@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة أثر للتسويق الرقمي - الشريك الأمثل لنموك الرقمي</title>
+    <meta name="description" content="شركة متخصصة في التسويق الرقمي والحلول التقنية المبتكرة. نساعد علامتك التجارية على الوصول لأهدافها وتحقيق نمو استثنائي">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+</head>
+<body class="light-theme">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-text">أثر</div>
+                <div class="loading-spinner"></div>
+            </div>
+            <div class="loading-text" data-translate="loading.text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo-container">
+                    <div class="logo" onclick="scrollToSection('hero')">
+                        <span class="logo-text">أثر</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <button onclick="scrollToSection('hero')" class="nav-link" data-translate="nav.home">الرئيسية</button>
+                    <button onclick="scrollToSection('services')" class="nav-link" data-translate="nav.services">الخدمات</button>
+                    <button onclick="scrollToSection('pricing')" class="nav-link" data-translate="nav.pricing">الباقات</button>
+                    <button onclick="scrollToSection('portfolio')" class="nav-link" data-translate="nav.portfolio">أعمالنا</button>
+                    <button onclick="scrollToSection('blog')" class="nav-link" data-translate="nav.blog">المدونة</button>
+                    <button onclick="scrollToSection('contact')" class="nav-link" data-translate="nav.contact">اتصل بنا</button>
+                </nav>
+
+                <!-- Desktop Actions -->
+                <div class="header-actions">
+                    <button id="themeToggle" class="theme-toggle" title="تبديل الوضع">
+                        <i class="fas fa-moon" id="themeIcon"></i>
+                    </button>
+                    <button id="languageToggle" class="language-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">العربية</span>
+                    </button>
+                    <button onclick="scrollToSection('contact')" class="cta-button" data-translate="nav.cta">احصل على استشارة مجانية</button>
+                </div>
+
+                <!-- Mobile Actions -->
+                <div class="mobile-actions">
+                    <button id="themeToggleMobile" class="theme-toggle-mobile" title="تبديل الوضع">
+                        <i class="fas fa-moon" id="themeIconMobile"></i>
+                    </button>
+                    <button id="languageToggleMobile" class="language-toggle-mobile">
+                        <i class="fas fa-globe"></i>
+                    </button>
+                    <button id="mobileMenuToggle" class="mobile-menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="mobile-menu">
+                <nav class="mobile-nav">
+                    <button onclick="scrollToSection('hero')" class="mobile-nav-link" data-translate="nav.home">الرئيسية</button>
+                    <button onclick="scrollToSection('services')" class="mobile-nav-link" data-translate="nav.services">الخدمات</button>
+                    <button onclick="scrollToSection('pricing')" class="mobile-nav-link" data-translate="nav.pricing">الباقات</button>
+                    <button onclick="scrollToSection('portfolio')" class="mobile-nav-link" data-translate="nav.portfolio">أعمالنا</button>
+                    <button onclick="scrollToSection('blog')" class="mobile-nav-link" data-translate="nav.blog">المدونة</button>
+                    <button onclick="scrollToSection('contact')" class="mobile-nav-link" data-translate="nav.contact">اتصل بنا</button>
+                    <button onclick="scrollToSection('contact')" class="mobile-cta-button" data-translate="nav.cta">احصل على استشارة مجانية</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge animate-fade-in-up">
+                        <span data-translate="hero.badge">🚀 الشريك الأمثل لنموك الرقمي</span>
+                    </div>
+                    
+                    <h1 class="hero-title animate-fade-in-up" style="animation-delay: 0.2s">
+                        <span data-translate="hero.title">نحن نصنع</span>
+                        <span class="highlight" data-translate="hero.title.highlight">الأثر</span>
+                        <span data-translate="hero.title.suffix">في التسويق الرقمي</span>
+                    </h1>
+                    
+                    <p class="hero-description animate-fade-in-up" style="animation-delay: 0.4s" data-translate="hero.description">
+                        شركة متخصصة في التسويق الرقمي والحلول التقنية المبتكرة. نساعد علامتك التجارية على الوصول لأهدافها وتحقيق نمو استثنائي في السوق السعودي والخليجي
+                    </p>
+
+                    <div class="hero-buttons animate-fade-in-up" style="animation-delay: 0.6s">
+                        <button onclick="scrollToSection('contact')" class="btn-primary">
+                            <span data-translate="hero.cta.primary">ابدأ مشروعك الآن</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button onclick="scrollToSection('portfolio')" class="btn-secondary">
+                            <i class="fas fa-play"></i>
+                            <span data-translate="hero.cta.secondary">شاهد أعمالنا</span>
+                        </button>
+                    </div>
+
+                    <div class="hero-stats animate-fade-in-up" style="animation-delay: 0.8s">
+                        <div class="stat-item">
+                            <div class="stat-number counter" data-target="500">+500</div>
+                            <div class="stat-label" data-translate="hero.stats.projects.label">مشروع ناجح</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number counter" data-target="200">+200</div>
+                            <div class="stat-label" data-translate="hero.stats.clients.label">عميل راضي</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label" data-translate="hero.stats.experience.label">سنوات خبرة</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-video animate-fade-in-scale" style="animation-delay: 0.4s">
+                    <div class="video-container">
+                        <video id="heroVideo" autoplay muted loop class="hero-video-element">
+                            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+                            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                            الفيديو غير مدعوم في متصفحك
+                        </video>
+                        <div class="video-overlay" id="videoOverlay">
+                            <button class="play-button" onclick="toggleVideo()">
+                                <i class="fas fa-play" id="playIcon"></i>
+                            </button>
+                            <button class="volume-button" onclick="toggleMute()">
+                                <i class="fas fa-volume-mute" id="volumeIcon"></i>
+                            </button>
+                        </div>
+                        <div class="video-badge">
+                            <div class="status-indicator"></div>
+                            <span>تسويق رقمي احترافي</span>
+                        </div>
+                        <div class="quality-badge">HD</div>
+                    </div>
+                    
+                    <!-- Decorative elements -->
+                    <div class="decoration decoration-1"></div>
+                    <div class="decoration decoration-2"></div>
+                    <div class="decoration decoration-3"></div>
+                    <div class="decoration decoration-4"></div>
+                    <div class="decoration decoration-5"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-badge">
+                    <div class="badge-dot"></div>
+                    <span data-translate="services.badge">⚡ خدماتنا المتميزة</span>
+                </div>
+                <h2 class="section-title" data-translate="services.title">خدمات شاملة لنجاح تسويقك الرقمي</h2>
+                <p class="section-description" data-translate="services.description">نقدم مجموعة متكاملة من الخدمات التسويقية المبتكرة التي تساعد علامتك التجارية على التميز والنمو في السوق الرقمي</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- SEO Service -->
+                <div class="service-card animate-on-scroll" data-service="seo">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1712571664162-602064e30014?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbWFya2V0aW5nJTIwU0VPfGVufDF8fHx8MTc1NjkxNjE5Nnww&ixlib=rb-4.1.0&q=80&w=600" alt="SEO">
+                        <div class="service-image-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-main">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3 data-translate="services.seo.title">تحسين محركات البحث (SEO)</h3>
+                        <p data-translate="services.seo.description">نحسن ترتيب موقعك في نتائج البحث ونزيد حركة الزوار بشكل طبيعي ومستدام</p>
+                        <ul class="service-features">
+                            <li data-translate="features.seo.1">تحسين الكلمات المفتاحية</li>
+                            <li data-translate="features.seo.2">تحسين المحتوى</li>
+                            <li data-translate="features.seo.3">بناء الروابط الخارجية</li>
+                        </ul>
+                        <button onclick="openContactForm('seo')" class="service-btn" data-translate="services.order">اطلب الخدمة</button>
+                    </div>
+                </div>
+
+                <!-- PPC Service -->
+                <div class="service-card animate-on-scroll" data-service="ppc">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1656164631610-f104326810c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHx3YWlkJTIwYWR2ZXJ0aXNpbmclMjBjYW1wYWlnbnxlbnwxfHx8fDE3NTY5MTYyMDB8MA&ixlib=rb-4.1.0&q=80&w=600" alt="PPC">
+                        <div class="service-image-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-main">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 data-translate="services.ppc.title">إعلانات مدفوعة (PPC)</h3>
+                        <p data-translate="services.ppc.description">نصمم حملات إعلانية مستهدفة على جوجل وفيسبوك لتحقيق أعلى عائد استثماري</p>
+                        <ul class="service-features">
+                            <li data-translate="features.ppc.1">إعلانات جوجل</li>
+                            <li data-translate="features.ppc.2">إعلانات فيسبوك</li>
+                            <li data-translate="features.ppc.3">إعلانات سناب شات</li>
+                        </ul>
+                        <button onclick="openContactForm('ppc')" class="service-btn" data-translate="services.order">اطلب الخدمة</button>
+                    </div>
+                </div>
+
+                <!-- Social Media Service -->
+                <div class="service-card animate-on-scroll" data-service="social">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1656164630621-8974e3a7e85c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYSUyMG1hbmFnZW1lbnR8ZW58MXx8fHwxNzU2OTE2MjA2fDA&ixlib=rb-4.1.0&q=80&w=600" alt="Social Media">
+                        <div class="service-image-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-main">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 data-translate="services.social.title">إدارة وسائل التواصل الاجتماعي</h3>
+                        <p data-translate="services.social.description">نبني وندير حضورك على منصات التواصل الاجتماعي بمحتوى جذاب وتفاعلي</p>
+                        <ul class="service-features">
+                            <li data-translate="features.social.1">إنستغرام وتيك توك</li>
+                            <li data-translate="features.social.2">تويتر ولينكد إن</li>
+                            <li data-translate="features.social.3">يوتيوب وسناب شات</li>
+                        </ul>
+                        <button onclick="openContactForm('social')" class="service-btn" data-translate="services.order">اطلب الخدمة</button>
+                    </div>
+                </div>
+
+                <!-- Content Creation Service -->
+                <div class="service-card animate-on-scroll" data-service="content">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1572814392266-1620040c58be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb250ZW50JTIwY3JlYXRpb24lMjBkZXNpZ258ZW58MXx8fHwxNzU2ODc4OTk0fDA&ixlib=rb-4.1.0&q=80&w=600" alt="Content Creation">
+                        <div class="service-image-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-main">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 data-translate="services.content.title">إنتاج المحتوى الإبداعي</h3>
+                        <p data-translate="services.content.description">فريق مبدع لإنتاج محتوى بصري ومكتوب يجذب جمهورك ويعزز هويتك التجارية</p>
+                        <ul class="service-features">
+                            <li data-translate="features.content.1">التصميم الجرافيكي</li>
+                            <li data-translate="features.content.2">إنتاج الفيديو</li>
+                            <li data-translate="features.content.3">كتابة المحتوى</li>
+                        </ul>
+                        <button onclick="openContactForm('content')" class="service-btn" data-translate="services.order">اطلب الخدمة</button>
+                    </div>
+                </div>
+
+                <!-- Analytics Service -->
+                <div class="service-card animate-on-scroll" data-service="analytics">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwYW5hbHl0aWNzJTIwZGFzaGJvYXJkfGVufDF8fHx8MTc1NjgyMjA0Mnww&ixlib=rb-4.1.0&q=80&w=600" alt="Analytics">
+                        <div class="service-image-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-main">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 data-translate="services.analytics.title">التحليل والإحصائيات</h3>
+                        <p data-translate="services.analytics.description">نحلل أداء حملاتك ونقدم تقارير مفصلة لقياس النجاح وتحسين النتائج</p>
+                        <ul class="service-features">
+                            <li data-translate="features.analytics.1">تحليل البيانات</li>
+                            <li data-translate="features.analytics.2">تقارير مفصلة</li>
+                            <li data-translate="features.analytics.3">قياس الأداء</li>
+                        </ul>
+                        <button onclick="openContactForm('analytics')" class="service-btn" data-translate="services.order">اطلب الخدمة</button>
+                    </div>
+                </div>
+
+                <!-- Web Development Service -->
+                <div class="service-card animate-on-scroll" data-service="web">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1613211431746-aacbe481a84b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMGRlc2lnbnxlbnwxfHx8fDE3NTY4OTIyMzd8MA&ixlib=rb-4.1.0&q=80&w=600" alt="Web Development">
+                        <div class="service-image-overlay">
+                            <div class="service-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-main">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 data-translate="services.web.title">تطوير المواقع الإلكترونية</h3>
+                        <p data-translate="services.web.description">نصمم ونطور مواقع إلكترونية عصرية ومتجاوبة تعكس هوية علامتك التجارية</p>
+                        <ul class="service-features">
+                            <li data-translate="features.web.1">تصميم متجاوب</li>
+                            <li data-translate="features.web.2">تجربة مستخدم مثلى</li>
+                            <li data-translate="features.web.3">تحسين السرعة</li>
+                        </ul>
+                        <button onclick="openContactForm('web')" class="service-btn" data-translate="services.order">اطلب الخدمة</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-cta animate-on-scroll">
+                <h3 data-translate="services.cta.text">هل تحتاج خدمة مخصصة؟</h3>
+                <button onclick="scrollToSection('contact')" class="cta-button" data-translate="services.cta.button">تحدث معنا الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-badge">
+                    <i class="fas fa-crown"></i>
+                    <span data-translate="pricing.badge">💎 باقات الأسعار</span>
+                </div>
+                <h2 class="section-title" data-translate="pricing.title">اختر الباقة المناسبة لأهدافك</h2>
+                <p class="section-description" data-translate="pricing.description">باقات مرنة ومصممة خصيصاً لتناسب جميع أحجام الأعمال، من الشركات الناشئة إلى المؤسسات الكبرى</p>
+                
+                <!-- Trust indicators -->
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <div class="trust-number counter" data-target="500">500</div>
+                        <div class="trust-label">عميل راضي</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-number">99%</div>
+                        <div class="trust-label">معدل الرضا</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-number">24/7</div>
+                        <div class="trust-label">دعم فني</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Basic Package -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="package-header">
+                        <div class="package-icon basic">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 data-translate="package.basic.name">أساسي</h3>
+                        <p data-translate="package.basic.desc">مثالي للشركات الناشئة والأعمال الصغيرة</p>
+                        <div class="price">
+                            <span class="amount counter" data-target="2500">2,500</span>
+                            <div class="price-details">
+                                <span class="currency" data-translate="pricing.currency">ريال</span>
+                                <span class="period" data-translate="pricing.monthly">شهرياً</span>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span data-translate="package.basic.feature.1">إدارة منصة واحدة من وسائل التواصل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.basic.feature.2">10 منشورات شهرياً</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.basic.feature.3">تصاميم جرافيكية أساسية</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.basic.feature.4">تقرير شهري مبسط</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.basic.feature.5">دعم فني عبر الواتساب</span></li>
+                    </ul>
+                    <button onclick="selectPackage('basic')" class="package-btn" data-translate="pricing.choose">اختر هذه الباقة</button>
+                </div>
+
+                <!-- Flexible Package -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="package-header">
+                        <div class="package-icon flexible">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 data-translate="package.flexible.name">مرن</h3>
+                        <p data-translate="package.flexible.desc">للشركات التي تحتاج مرونة أكثر</p>
+                        <div class="price">
+                            <span class="amount counter" data-target="4500">4,500</span>
+                            <div class="price-details">
+                                <span class="currency" data-translate="pricing.currency">ريال</span>
+                                <span class="period" data-translate="pricing.monthly">شهرياً</span>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span data-translate="package.flexible.feature.1">إدارة منصتين من وسائل التواصل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.flexible.feature.2">20 منشور شهرياً</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.flexible.feature.3">تصاميم جرافيكية متقدمة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.flexible.feature.4">حملة إعلانية واحدة شهرياً</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.flexible.feature.5">تقرير أداء شهري</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.flexible.feature.6">دعم فني على مدار الساعة</span></li>
+                    </ul>
+                    <button onclick="selectPackage('flexible')" class="package-btn" data-translate="pricing.choose">اختر هذه الباقة</button>
+                </div>
+
+                <!-- Silver Package -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="package-header">
+                        <div class="package-icon silver">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 data-translate="package.silver.name">فضي</h3>
+                        <p data-translate="package.silver.desc">الخيار الأمثل للشركات المتوسطة</p>
+                        <div class="price">
+                            <span class="amount counter" data-target="7500">7,500</span>
+                            <div class="price-details">
+                                <span class="currency" data-translate="pricing.currency">ريال</span>
+                                <span class="period" data-translate="pricing.monthly">شهرياً</span>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.1">إدارة 3 منصات من وسائل التواصل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.2">30 منشور شهرياً</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.3">إنتاج فيديوهات قصيرة (5 شهرياً)</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.4">حملتان إعلانيتان شهرياً</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.5">تحسين محركات البحث الأساسي</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.6">تقارير أداء مفصلة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.silver.feature.7">استشارات تسويقية شهرية</span></li>
+                    </ul>
+                    <button onclick="selectPackage('silver')" class="package-btn" data-translate="pricing.choose">اختر هذه الباقة</button>
+                </div>
+
+                <!-- Gold Package (Popular) -->
+                <div class="pricing-card popular animate-on-scroll">
+                    <div class="popular-badge" data-translate="pricing.popular">الأكثر شعبية</div>
+                    <div class="package-header">
+                        <div class="package-icon gold">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 data-translate="package.gold.name">ذهبي</h3>
+                        <p data-translate="package.gold.desc">الباقة الأكثر شعبية للشركات الطموحة</p>
+                        <div class="price">
+                            <span class="amount counter" data-target="12000">12,000</span>
+                            <div class="price-details">
+                                <span class="currency" data-translate="pricing.currency">ريال</span>
+                                <span class="period" data-translate="pricing.monthly">شهرياً</span>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.1">إدارة جميع منصات التواصل الاجتماعي</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.2">50 منشور شهرياً عالي الجودة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.3">إنتاج فيديوهات احترافية (10 شهرياً)</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.4">4 حملات إعلانية مستهدفة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.5">تحسين محركات البحث المتقدم</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.6">تطوير استراتيجية تسويقية شاملة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.7">مدير حساب مخصص</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.gold.feature.8">تقارير أداء أسبوعية مفصلة</span></li>
+                    </ul>
+                    <button onclick="selectPackage('gold')" class="package-btn" data-translate="pricing.choose">اختر هذه الباقة</button>
+                </div>
+
+                <!-- Platinum Package -->
+                <div class="pricing-card animate-on-scroll">
+                    <div class="package-header">
+                        <div class="package-icon platinum">
+                            <i class="fas fa-diamond"></i>
+                        </div>
+                        <h3 data-translate="package.platinum.name">بلاتيني</h3>
+                        <p data-translate="package.platinum.desc">الحل الشامل للمؤسسات الكبرى</p>
+                        <div class="price">
+                            <span class="amount counter" data-target="25000">25,000</span>
+                            <div class="price-details">
+                                <span class="currency" data-translate="pricing.currency">ريال</span>
+                                <span class="period" data-translate="pricing.monthly">شهرياً</span>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.1">حلول تسويقية شاملة ومخصصة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.2">محتوى غير محدود عالي الجودة</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.3">إنتاج فيديوهات سينمائية</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.4">حملات إعلانية متقدمة ومتعددة المنصات</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.5">تطوير وإدارة موقع إلكتروني</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.6">تحسين محركات البحث الاحترافي</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.7">فريق مخصص بالكامل</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.8">تقارير وتحليلات يومية</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="package.platinum.feature.9">استشارات استراتيجية أسبوعية</span></li>
+                    </ul>
+                    <button onclick="selectPackage('platinum')" class="package-btn" data-translate="pricing.choose">اختر هذه الباقة</button>
+                </div>
+            </div>
+
+            <div class="pricing-footer animate-on-scroll">
+                <p class="guarantee">🛡️ جميع الباقات تشمل ضمان استرداد المبلغ خلال 30 يوم</p>
+                <p class="vat">* الأسعار شاملة ضريبة القيمة المضافة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-badge">
+                    <i class="fas fa-trophy"></i>
+                    <span data-translate="portfolio.badge">🎯 معرض أعمالنا</span>
+                </div>
+                <h2 class="section-title" data-translate="portfolio.title">قصص نجاح حقيقية لعملائنا</h2>
+                <p class="section-description" data-translate="portfolio.description">اكتشف كيف ساعدنا عملاءنا على تحقيق أهدافهم وتجاوز توقعاتهم من خلال حلولنا التسويقية المبتكرة</p>
+            </div>
+
+            <div class="portfolio-stats animate-on-scroll">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number counter" data-target="500">500</div>
+                        <div class="stat-label">متوسط نمو العملاء %</div>
+                        <div class="stat-description">تحقق عملاؤنا نمواً استثنائياً في أعمالهم</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number counter" data-target="200">200</div>
+                        <div class="stat-label">عميل راضي +</div>
+                        <div class="stat-description">شركات وأفراد يثقون بخدماتنا المتميزة</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number counter" data-target="50">50</div>
+                        <div class="stat-label">جائزة ومعرض +</div>
+                        <div class="stat-description">اعتراف بجودة وإبداع مشاريعنا</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item animate-on-scroll" data-project-id="1">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="مشروع تجارة إلكترونية">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-view" onclick="viewProject(1)">
+                                <i class="fas fa-eye"></i>
+                                شاهد المشروع
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>موقع تجارة إلكترونية متطور</h3>
+                        <p>تطوير منصة تجارة إلكترونية شاملة مع نظام إدارة متقدم ونمو 300% في المبيعات</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">تطوير ويب</span>
+                            <span class="tag">تجارة إلكترونية</span>
+                            <span class="tag">UX/UI</span>
+                        </div>
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <span class="stat-value">300%</span>
+                                <span class="stat-label">نمو المبيعات</span>
+                            </div>
+                            <div class="portfolio-stat">
+                                <span class="stat-value">45%</span>
+                                <span class="stat-label">تحسين التحويل</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item animate-on-scroll" data-project-id="2">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="حملة تسويقية">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-view" onclick="viewProject(2)">
+                                <i class="fas fa-eye"></i>
+                                شاهد المشروع
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>حملة تسويقية متكاملة</h3>
+                        <p>حملة تسويقية شاملة عبر منصات متعددة حققت وصول 5 مليون شخص وزيادة 250% في الوعي بالعلامة التجارية</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">تسويق رقمي</span>
+                            <span class="tag">إعلانات</span>
+                            <span class="tag">وسائل التواصل</span>
+                        </div>
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <span class="stat-value">5M</span>
+                                <span class="stat-label">مشاهدة</span>
+                            </div>
+                            <div class="portfolio-stat">
+                                <span class="stat-value">250%</span>
+                                <span class="stat-label">نمو الوعي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item animate-on-scroll" data-project-id="3">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1586244439413-bc2288941dda?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="هوية بصرية">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-view" onclick="viewProject(3)">
+                                <i class="fas fa-eye"></i>
+                                شاهد المشروع
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>تصميم هوية بصرية مميزة</h3>
+                        <p>تطوير هوية بصرية كاملة ومتماسكة تعكس قيم العلامة التجارية وتميزها عن المنافسين</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">تصميم</span>
+                            <span class="tag">هوية بصرية</span>
+                            <span class="tag">علامة تجارية</span>
+                        </div>
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <span class="stat-value">150%</span>
+                                <span class="stat-label">تحسين التعرف</span>
+                            </div>
+                            <div class="portfolio-stat">
+                                <span class="stat-value">90%</span>
+                                <span class="stat-label">رضا العملاء</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item animate-on-scroll" data-project-id="4">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1553028826-f4804a6dfd3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="تطبيق جوال">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-view" onclick="viewProject(4)">
+                                <i class="fas fa-eye"></i>
+                                شاهد المشروع
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>تطبيق جوال تفاعلي</h3>
+                        <p>تطوير تطبيق جوال بتقنيات حديثة وتجربة مستخدم مثلى مع أكثر من 100 ألف تحميل</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">تطبيقات جوال</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">React Native</span>
+                        </div>
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <span class="stat-value">100K+</span>
+                                <span class="stat-label">تحميل</span>
+                            </div>
+                            <div class="portfolio-stat">
+                                <span class="stat-value">4.8</span>
+                                <span class="stat-label">تقييم المتجر</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item animate-on-scroll" data-project-id="5">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="استراتيجية SEO">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-view" onclick="viewProject(5)">
+                                <i class="fas fa-eye"></i>
+                                شاهد المشروع
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>استراتيجية SEO شاملة</h3>
+                        <p>تحسين محركات البحث لموقع تجاري وتحقيق المرتبة الأولى في جوجل للكلمات المفتاحية الرئيسية</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">SEO</span>
+                            <span class="tag">تحسين محركات البحث</span>
+                            <span class="tag">تحليل المنافسين</span>
+                        </div>
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <span class="stat-value">400%</span>
+                                <span class="stat-label">نمو الزيارات</span>
+                            </div>
+                            <div class="portfolio-stat">
+                                <span class="stat-value">#1</span>
+                                <span class="stat-label">ترتيب جوجل</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item animate-on-scroll" data-project-id="6">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="إدارة وسائل التواصل">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-view" onclick="viewProject(6)">
+                                <i class="fas fa-eye"></i>
+                                شاهد المشروع
+                            </button>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>إدارة وسائل التواصل الاجتماعي</h3>
+                        <p>بناء حضور قوي ومتفاعل على جميع منصات التواصل الاجتماعي مع نمو 500% في المتابعين</p>
+                        <div class="portfolio-tags">
+                            <span class="tag">وسائل التواصل</span>
+                            <span class="tag">إدارة محتوى</span>
+                            <span class="tag">تفاعل المجتمع</span>
+                        </div>
+                        <div class="portfolio-stats">
+                            <div class="portfolio-stat">
+                                <span class="stat-value">500%</span>
+                                <span class="stat-label">نمو المتابعين</span>
+                            </div>
+                            <div class="portfolio-stat">
+                                <span class="stat-value">25%</span>
+                                <span class="stat-label">معدل التفاعل</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-cta animate-on-scroll">
+                <h3>هل تريد أن تكون قصة النجاح التالية؟</h3>
+                <button onclick="scrollToSection('contact')" class="cta-button">ابدأ مشروعك الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-badge">
+                    <i class="fas fa-pen-nib"></i>
+                    <span data-translate="blog.badge">📝 مدونة أثر</span>
+                </div>
+                <h2 class="section-title" data-translate="blog.title">أحدث المقالات والنصائح التسويقية</h2>
+                <p class="section-description" data-translate="blog.description">اكتشف أحدث اتجاهات التسويق الرقمي ونصائح الخبراء لتطوير أعمالك وتحقيق النمو المستدام</p>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card animate-on-scroll" onclick="openArticle(1)">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbWFya2V0aW5nJTIwc3RyYXRlZ3l8ZW58MXx8fHwxNzU2OTE2Mjc3fDA&ixlib=rb-4.1.0&q=80&w=800" alt="استراتيجيات التسويق الرقمي">
+                        <div class="blog-category">استراتيجيات التسويق</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-author">
+                                <i class="fas fa-user"></i>
+                                أحمد محمد
+                            </span>
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i>
+                                15 يناير 2024
+                            </span>
+                            <span class="blog-read-time">
+                                <i class="fas fa-clock"></i>
+                                5 دقائق قراءة
+                            </span>
+                        </div>
+                        <h3>أفضل استراتيجيات التسويق الرقمي لعام 2024</h3>
+                        <p>تعرف على أحدث الاستراتيجيات التي ستحدث فرقاً في نجاح عملك الرقمي وكيفية تطبيقها بفعالية</p>
+                        <button class="blog-read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="blog-card animate-on-scroll" onclick="openArticle(2)">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8c2c0c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxTRU8lMjBzZWFyY2glMjBlbmdpbmV8ZW58MXx8fHwxNzU2OTE2Mjg3fDA&ixlib=rb-4.1.0&q=80&w=800" alt="تحسين محركات البحث">
+                        <div class="blog-category">تحسين محركات البحث</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-author">
+                                <i class="fas fa-user"></i>
+                                سارة أحمد
+                            </span>
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i>
+                                10 يناير 2024
+                            </span>
+                            <span class="blog-read-time">
+                                <i class="fas fa-clock"></i>
+                                7 دقائق قراءة
+                            </span>
+                        </div>
+                        <h3>كيف تحسن من ترتيب موقعك في محركات البحث؟</h3>
+                        <p>دليل شامل لتحسين SEO وزيادة ظهور موقعك في نتائج البحث مع أفضل الممارسات العملية</p>
+                        <button class="blog-read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="blog-card animate-on-scroll" onclick="openArticle(3)">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYSUyMG1hbmFnZW1lbnR8ZW58MXx8fHwxNzU2OTE2Mjk2fDA&ixlib=rb-4.1.0&q=80&w=800" alt="إدارة وسائل التواصل الاجتماعي">
+                        <div class="blog-category">وسائل التواصل</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-author">
+                                <i class="fas fa-user"></i>
+                                محمد علي
+                            </span>
+                            <span class="blog-date">
+                                <i class="fas fa-calendar"></i>
+                                5 يناير 2024
+                            </span>
+                            <span class="blog-read-time">
+                                <i class="fas fa-clock"></i>
+                                6 دقائق قراءة
+                            </span>
+                        </div>
+                        <h3>فن إدارة وسائل التواصل الاجتماعي للأعمال</h3>
+                        <p>كيف تبني حضوراً قوياً على منصات التواصل الاجتماعي وتزيد من التفاعل مع جمهورك المستهدف</p>
+                        <button class="blog-read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="blog-cta animate-on-scroll">
+                <h3>هل تريد قراءة المزيد؟</h3>
+                <div class="blog-cta-actions">
+                    <button onclick="window.website.openBlogManagement()" class="cta-button secondary">
+                        <i class="fas fa-cog"></i>
+                        إدارة المدونة
+                    </button>
+                    <button class="cta-button">عرض جميع المقالات</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <div class="section-badge">
+                    <i class="fas fa-paper-plane"></i>
+                    <span data-translate="contact.badge">📞 تواصل معنا</span>
+                </div>
+                <h2 class="section-title" data-translate="contact.title">هل أنت مستعد لبدء رحلة نجاحك؟</h2>
+                <p class="section-description" data-translate="contact.description">تواصل معنا اليوم واحصل على استشارة مجانية لتطوير استراتيجية تسويقية فعالة تحقق أهدافك</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-form-section animate-on-scroll">
+                    <h3 data-translate="contact.form.title">أرسل لنا رسالة</h3>
+                    
+                    <!-- Selected Service Display -->
+                    <div id="selectedServiceDisplay" class="selected-service" style="display: none;">
+                        <div class="selected-service-content">
+                            <span>الخدمة المختارة: </span>
+                            <strong id="selectedServiceText"></strong>
+                            <button type="button" onclick="window.website.hideSelectedService()" class="remove-service">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="الاسم الكامل" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="البريد الإلكتروني" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="رقم الهاتف">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="company" name="company" placeholder="اسم الشركة">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="service" name="service">
+                                <option value="">اختر الخدمة المطلوبة</option>
+                                <option value="seo">تحسين محركات البحث (SEO)</option>
+                                <option value="ppc">إعلانات مدفوعة (PPC)</option>
+                                <option value="social">إدارة وسائل التواصل الاجتماعي</option>
+                                <option value="content">إنتاج المحتوى الإبداعي</option>
+                                <option value="analytics">التحليل والإحصائيات</option>
+                                <option value="web">تطوير المواقع الإلكترونية</option>
+                                <option value="consulting">استشارة تسويقية</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="رسالتك" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="form-submit-btn" data-translate="contact.form.send">
+                            <span>إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="formSuccess" class="form-success" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h4 data-translate="contact.form.success">تم الإرسال بنجاح!</h4>
+                        <p data-translate="contact.form.successMessage">سنتواصل معك في أقرب وقت ممكن</p>
+                    </div>
+                </div>
+
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>اتصل بنا</h4>
+                            <p>+966 10 3325 8639</p>
+                            <span>متاح 24/7</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>راسلنا</h4>
+                            <p>info@athar-digital.com</p>
+                            <span>نرد خلال ساعة واحدة</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>موقعنا</h4>
+                            <p>الرياض، المملكة العربية السعودية</p>
+                            <span>زورنا في مكتبنا</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>ساعات العمل</h4>
+                            <p>الأحد - الخميس: 9:00 - 18:00</p>
+                            <span>الجمعة والسبت: عطلة</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>تابعنا على وسائل التواصل</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link linkedin">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link youtube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <span class="logo-text">أثر</span>
+                        </div>
+                        <p>نحن شركة متخصصة في التسويق الرقمي والحلول التقنية المبتكرة. نساعد علامتك التجارية على تحقيق النمو والتميز في السوق الرقمي.</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" title="تويتر"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" title="لينكد إن"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" title="إنستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" title="يوتيوب"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>خدماتنا</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">تحسين محركات البحث</a></li>
+                        <li><a href="#services">إعلانات مدفوعة</a></li>
+                        <li><a href="#services">إدارة وسائل التواصل</a></li>
+                        <li><a href="#services">إنتاج المحتوى</a></li>
+                        <li><a href="#services">تطوير المواقع</a></li>
+                        <li><a href="#services">التحليل والإحصائيات</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>الشركة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">من نحن</a></li>
+                        <li><a href="#portfolio">أعمالنا</a></li>
+                        <li><a href="#blog">المدونة</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                        <li><a href="#">الوظائف</a></li>
+                        <li><a href="#">الشراكات</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>الدعم</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">مركز المساعدة</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                        <li><a href="#">ضمان الجودة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> +966 10 3325 8639</p>
+                        <p><i class="fas fa-envelope"></i> info@athar-digital.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> الرياض، السعودية</p>
+                        <p><i class="fas fa-clock"></i> الأحد - الخميس: 9:00 - 18:00</p>
+                    </div>
+                    
+                    <div class="newsletter-signup">
+                        <h5>اشترك في نشرتنا الإخبارية</h5>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="بريدك الإلكتروني" required>
+                            <button type="submit">اشترك</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 شركة أثر للتسويق الرقمي. جميع الحقوق محفوظة.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">سياسة الخصوصية</a>
+                        <a href="#">شروط الاستخدام</a>
+                        <a href="#">سياسة ملفات تعريف الارتباط</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <button class="floating-btn floating-whatsapp" title="تواصل عبر الواتساب">
+            <i class="fab fa-whatsapp"></i>
+        </button>
+        <button class="floating-btn floating-phone" title="اتصل بنا">
+            <i class="fas fa-phone"></i>
+        </button>
+        <button id="backToTop" class="floating-btn floating-top" title="العودة للأعلى">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Blog Article Modal -->
+    <div id="articleModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div id="articleContent"></div>
+        </div>
+    </div>
+
+    <!-- Blog Management Modal -->
+    <div id="blogManagementModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="blog-management-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
